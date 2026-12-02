@@ -1,1 +1,47 @@
+<svg viewBox="0 0 900 240" width="900" height="240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#075985" />
+      <stop offset="45%" stop-color="#0284c7" />
+      <stop offset="80%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#bae6fd" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="82%" cy="28%" r="28%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#e0f2fe" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="hillBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d9488" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#115e59" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#15803d" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#064e3b" stop-opacity="1" />
+    </linearGradient>
+  </defs>
 
+  
+  <rect width="900" height="240" rx="14" fill="url(#sky)" />
+  <rect width="900" height="240" rx="14" fill="url(#sunGlow)" />
+
+  
+  <path d="M 560 72 Q 580 54 606 60 Q 624 44 652 56 Q 674 52 686 72 Z" fill="#ffffff" opacity="0.22" />
+  <path d="M 695 104 Q 710 92 728 96 Q 742 86 760 94 Q 776 92 784 104 Z" fill="#ffffff" opacity="0.18" />
+
+  
+  <path d="M 0 185 Q 190 135 390 178 T 900 160 L 900 240 L 0 240 Z" fill="url(#hillBack)" />
+  <path d="M 0 205 Q 240 165 480 202 T 900 182 L 900 240 L 0 240 Z" fill="url(#hillFront)" />
+
+  
+  <text x="52" y="96" fill="#ffffff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="0.8">
+    Mohammed Saif
+  </text>
+  <rect x="52" y="112" width="160" height="3" rx="1.5" fill="#e0f2fe" opacity="0.9" />
+  <text x="52" y="142" fill="#e0f2fe" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="500">
+    Systems &amp; Applied AI Engineer  ·  Hyderabad, India
+  </text>
+  <text x="52" y="168" fill="#bae6fd" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5">
+    Verifiable AI Agent Runtimes  |  Edge Telemetry  |  MLOps Pipelines
+  </text>
+</svg>
