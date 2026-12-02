@@ -8,8 +8,11 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions: 
+      contents: write # <--- THIS is the magic line that fixes exit code 128
+
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4 # <--- Updated to v4 to fix Node.js warning
       
       - name: Generate snake SVG
         uses: Platane/snk/svg-only@v3
@@ -19,7 +22,7 @@ jobs:
             dist/github-snake-dark.svg?palette=github-dark
             
       - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+        uses: crazy-max/ghaction-github-pages@v4.1.0 # <--- Updated to v4 to fix Node.js warning
         with:
           target_branch: output
           build_dir: dist
